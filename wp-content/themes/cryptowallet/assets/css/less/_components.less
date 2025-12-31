@@ -1,0 +1,86 @@
+.cw-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: @space-3 @space-6;
+  border-radius: @radius-pill;
+  font-weight: 600;
+  font-size: @font-size-base;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+
+  &:hover {
+    opacity: 0.7;
+  }
+}
+
+.cw-button--primary {
+  background-color: @color-primary;
+  color: @color-text-invert;
+  box-shadow: 0 12px 30px @color-shadow-soft;
+}
+
+.cw-button--outline {
+  background-color: transparent;
+  color: @color-primary;
+  border: 1px solid fade(@color-primary, 60%);
+}
+
+.cw-button--yellow {
+  background-color: @color-accent-yellow;
+  color: @color-text-main;
+}
+
+.cw-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: @space-1 @space-3;
+  border-radius: @radius-pill;
+  font-size: @font-size-sm;
+  background-color: fade(@color-primary, 10%);
+  color: @color-primary;
+}
+
+.cw-card {
+  background-color: @color-bg-soft;
+  border-radius: 32px;
+  padding: @space-12;
+}
+
+.cw-card--soft {
+  box-shadow: none;
+  border: 1px solid @color-border-soft;
+}
+
+.cw-card__icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: @color-accent-yellow;
+}
+
+.cw-card__title {
+  font-size: clamp(@font-size-lg, 3.5vw, @font-size-xl);
+  margin: 0 0 @space-2;
+  line-height: @line-height-heading;
+}
+
+.cw-card__text {
+  margin: 0;
+  color: @color-text-muted;
+  font-size: clamp(@font-size-sm, 2.4vw, @font-size-lg);}
+
+//
+//  Mobile
+//  _____________________________________________
+
+@media (max-width: 767px) {
+  .cw-card {
+    padding: @space-6;
+  }
+}

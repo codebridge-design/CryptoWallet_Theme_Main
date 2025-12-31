@@ -1,0 +1,9 @@
+# ignore everything by default
+*
+
+# allow these
+!wp-content/
+!wp-content/**
+
+!dump.zip
+!.gitignore

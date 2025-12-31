@@ -1,0 +1,223 @@
+//
+// Footer
+// _____________________________________________
+
+.cw-footer {
+  margin-top: @space-16;
+  color: @color-text-main;
+
+  &__support {
+    background: @color-primary;
+    border-radius: @radius-lg;
+    padding: @space-8 @space-10;
+    color: @color-text-invert;
+  }
+
+  &__support-inner {
+    display: flex;
+    align-items: flex-start;
+    align-items: center;
+    gap: @space-10;
+  }
+
+  &__support-col {
+    &--left {
+      max-width: 260px;
+    }
+
+    &--contacts {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      gap: 100px;
+    }
+
+    &--social {
+      min-width: 200px;
+      border-left: 1px solid fade(@color-bg-white, 40%);
+      padding-left: @space-8;
+    }
+  }
+
+  &__support-title {
+    font-size: @font-size-lg;
+    font-weight: 700;
+    margin: 0 0 10px;
+  }
+
+  &__support-text {
+    font-size: @font-size-sm;
+    line-height: @line-height-base;
+  }
+
+  &__contact {
+    display: flex;
+    align-items: center;
+    gap: @space-3;
+  }
+
+  &__contact-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 999px;
+    background: @color-accent-yellow;
+
+    &--tg {
+      background: @color-accent-blue;
+    }
+  }
+
+  &__contact-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  &__contact-main {
+    font-size: @font-size-sm;
+    font-weight: 600;
+    color: @color-text-invert;
+    text-decoration: none;
+  }
+
+  &__contact-label {
+    font-size: @font-size-xs;
+    color: fade(@color-text-invert, 80%);
+  }
+
+  // соцмережі
+  &__social-title {
+    font-size: @font-size-lg;
+    font-weight: 700;
+    margin: 0 0 15px;
+  }
+
+  &__social-list {
+    display: flex;
+    gap: @space-3;
+  }
+
+  &__social-item {
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    background: @color-accent-yellow;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+  }
+
+  &__social-icon {
+    width: 18px;
+    height: 18px;
+    // знову ж таки, можна задати background-image для конкретних іконок
+  }
+
+  // нижня частина
+  &__bottom {
+    padding: @space-6 0 @space-8;
+  }
+
+  &__bottom-inner {
+    display: flex;
+    flex-direction: column;
+    gap: @space-4;
+    align-items: center;
+    text-align: center;
+  }
+
+  &__menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    .menu-item {
+      margin-bottom: 20px;
+      padding: 0 20px;
+    }
+
+    a {
+      font-size: @font-size-sm;
+      text-decoration: none;
+      color: @color-text-main;
+
+      &:hover {
+        color: @color-primary;
+      }
+    }
+
+    .pll-parent-menu-item>.sub-menu {
+      left: 15px;
+    }
+  }
+
+  &__copy {
+    font-size: @font-size-xs;
+    color: @color-text-muted;
+  }
+
+  &__contact-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+
+    img {
+      display: block;
+      width: 24px;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &__social-item {
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    background: @color-accent-yellow;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+
+    img {
+      display: block;
+      width: 24px;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  @media (max-width: 768px) {
+    &__support-col--left {
+      text-align: center;
+    }
+
+    &__support-col--contacts {
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    &__support-col--social {
+      border-left: none;
+      padding-left: 0;
+    }
+
+    &__social-list {
+      justify-content: center;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    &__support-inner {
+      flex-direction: column;
+      gap: @space-6;
+      padding: 0;
+    }
+  }
+}
